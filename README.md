@@ -1,3 +1,7 @@
+<img src="https://maribsanitation.wordpress.com/wp-content/uploads/2026/10/marib-yard-drain-cleaning.webp?w=480" width="440" alt="صورة توضيحية: معدات تنظيف فتحة صرف خارجية" />
+
+*صورة توضيحية وليست توثيقًا لزيارة عميل.* [تنظيف البالوعات ومصارف الساحات](https://maribsanitation.wordpress.com/ras-al-khaimah-drain-cleaning/)
+
 # خدمات مأرب المدينة في رأس الخيمة
 
 دليل لخدمات الصرف الصحي ومكافحة الحشرات والآفات في رأس الخيمة. المقالات والتفاصيل على الموقع الرسمي؛ تُؤكد الخدمة والموعد بعد مراجعة المنطقة ونوع العقار والحالة.
