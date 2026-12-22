@@ -1,0 +1,56 @@
+# خدمات مأرب المدينة في رأس الخيمة
+
+دليل لخدمات الصرف الصحي ومكافحة الحشرات والآفات في رأس الخيمة. المقالات والتفاصيل على الموقع الرسمي؛ تُؤكد الخدمة والموعد بعد مراجعة المنطقة ونوع العقار والحالة.
+
+## الخدمات الرئيسية
+
+- [خدمات الصرف الصحي](https://maribsanitation.wordpress.com/ras-al-khaimah-drainage-services/)
+- [مكافحة الحشرات والآفات](https://maribsanitation.wordpress.com/pest-control-ras-al-khaimah/)
+
+## خدمات الصرف الصحي الفرعية
+
+- [تسليك المجاري](https://maribsanitation.wordpress.com/ras-al-khaimah-drain-unblocking/)
+- [تنظيف البالوعات](https://maribsanitation.wordpress.com/ras-al-khaimah-drain-cleaning/)
+- [الاستفسار عن شفط البيارات](https://maribsanitation.wordpress.com/ras-al-khaimah-sewage-pumping/)
+- [روائح الصرف](https://maribsanitation.wordpress.com/ras-al-khaimah-sewer-odor/)
+- [التنظيف بالضغط العالي](https://maribsanitation.wordpress.com/ras-al-khaimah-hydro-jetting/)
+- [فحص بالكاميرا](https://maribsanitation.wordpress.com/ras-al-khaimah-drain-camera-inspection/)
+- [تنظيف المناهل](https://maribsanitation.wordpress.com/ras-al-khaimah-manhole-cleaning/)
+- [معاينة الطفح](https://maribsanitation.wordpress.com/ras-al-khaimah-sewer-overflow/)
+- [الصيانة الوقائية](https://maribsanitation.wordpress.com/ras-al-khaimah-preventive-drainage-maintenance/)
+- [مصارف المطاعم](https://maribsanitation.wordpress.com/restaurant-kitchen-drainage-ras-al-khaimah/)
+
+## خدمات مكافحة الآفات الفرعية
+
+- [معاينة الصراصير](https://maribsanitation.wordpress.com/cockroach-control-ras-al-khaimah/)
+- [بق الفراش](https://maribsanitation.wordpress.com/bed-bug-control-ras-al-khaimah/)
+- [القوارض](https://maribsanitation.wordpress.com/rodent-control-ras-al-khaimah/)
+- [البعوض والذباب](https://maribsanitation.wordpress.com/mosquito-fly-control-ras-al-khaimah/)
+- [معاينة شبك إبعاد الطيور](https://maribsanitation.wordpress.com/bird-netting-assessment-ras-al-khaimah/)
+- [الوقاية من دخول الزواحف](https://maribsanitation.wordpress.com/reptile-entry-point-inspection-ras-al-khaimah/)
+
+## مقالات وأدلة الدعم
+
+- [عودة الانسداد بعد التسليك](https://maribsanitation.wordpress.com/2026/12/13/rak-drainage-visit-record/)
+- [روائح الصرف عند إعادة فتح منزل](https://maribsanitation.wordpress.com/2026/12/13/rak-reopening-property-drainage/)
+- [علامات الآفات عند استلام شقة](https://maribsanitation.wordpress.com/2026/12/14/rak-apartment-handover-pest-checklist/)
+- [علامات النمل الأبيض والتحقق من نطاق الاعتماد](https://maribsanitation.wordpress.com/2026/12/17/termite-inspection-checklist-ras-al-khaimah/)
+
+## دليل المناطق
+
+- [مناطق خدمة الصرف الصحي](https://maribsanitation.wordpress.com/ras-al-khaimah-service-areas/)
+- [مناطق مكافحة الآفات](https://maribsanitation.wordpress.com/pest-control-ras-al-khaimah-areas/)
+
+### صفحات الصرف الصحي حسب المنطقة
+
+[الظيت](https://maribsanitation.wordpress.com/ras-al-khaimah-al-dhait-drainage/) · [النخيل](https://maribsanitation.wordpress.com/ras-al-khaimah-al-nakheel-drainage/) · [خزام](https://maribsanitation.wordpress.com/ras-al-khaimah-khuzam-drainage/) · [المعيريض](https://maribsanitation.wordpress.com/ras-al-khaimah-al-mairid-drainage/) · [الرمس](https://maribsanitation.wordpress.com/ras-al-khaimah-al-rams-drainage/) · [الجزيرة الحمراء](https://maribsanitation.wordpress.com/ras-al-khaimah-al-jazirah-al-hamra-drainage/) · [ميناء العرب](https://maribsanitation.wordpress.com/ras-al-khaimah-mina-al-arab-drainage/) · [قرية الحمراء](https://maribsanitation.wordpress.com/ras-al-khaimah-al-hamra-village-drainage/)
+
+تجد الأحياء الخاصة بمعاينة الآفات في دليل مناطق المكافحة أعلاه؛ وهي أقسام ضمن الدليل.
+
+## تواصل وطلب خدمة
+
+- [نموذج طلب الصرف الصحي](https://maribsanitation.wordpress.com/اتصل-بنا/#marib-contact-form) · [نموذج مكافحة الحشرات](https://maribsanitation.wordpress.com/اتصل-بنا/#pest-request)
+- [واتساب مأرب المدينة](https://wa.me/971526480547) · الاتصال: **052 648 0547**
+- [موقع مأرب المدينة](https://maribsanitation.wordpress.com/) · [ملف المؤسسة على GitHub](https://github.com/marabelmadennhsanitation/)
+
+اذكر الإمارة والحي ونوع المشكلة عند الطلب. لا تنشر رقمك أو عنوان العقار في قضايا GitHub؛ استخدم نموذج التواصل أو واتساب. تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
