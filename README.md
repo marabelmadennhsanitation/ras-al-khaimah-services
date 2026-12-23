@@ -63,3 +63,13 @@
 - [موقع مأرب المدينة](https://maribsanitation.wordpress.com/) · [ملف المؤسسة على GitHub](https://github.com/marabelmadennhsanitation/)
 
 تُبلّغ مشكلات الشبكة العامة إلى الجهة المحلية المختصة.
+
+
+## أدلة مصوّرة وتحديثات مأرب المدينة في رأس الخيمة
+
+- [دليل مناطق الصرف الصحي في رأس الخيمة](https://www.pinterest.com/pin/1121537113495217685/)
+- [تسليك المجاري والانسداد المتكرر](https://www.pinterest.com/pin/1121537113495217708/)
+- [مكافحة القوارض ومنافذ الدخول](https://www.pinterest.com/pin/1121537113495217756/)
+- [Instagram الرسمي – @maraibalmadina](https://www.instagram.com/maraibalmadina/) · [جميع قنوات التواصل الرسمية](https://maribalmadinah.link/)
+
+البطاقات توعوية، والصور التوضيحية ليست توثيقًا لعمل ميداني منفذ. لطلب المعاينة استخدم النموذج المخصص أعلاه.
